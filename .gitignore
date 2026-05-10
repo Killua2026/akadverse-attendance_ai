@@ -1,0 +1,25 @@
+#Environments
+.env
+venv/
+env/
+pycache/
+*.pyc
+
+#AI Model Weights and Cache
+#DeepFace downloads models like ArcFace here
+.deepface/
+models/
+
+#Application Data
+#Local storage for enrolled student photos
+face_profiles/
+temp_data/
+
+#Temporary Image Files
+*.jpg
+*.png
+*.jpeg
+
+#IDEs
+.vscode/
+.idea/

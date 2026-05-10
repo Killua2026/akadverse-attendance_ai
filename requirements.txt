@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+python-dotenv
+deepface
+opencv-python
+tf-keras
+pytesseract
+pillow
+rapidfuzz
+numpy
